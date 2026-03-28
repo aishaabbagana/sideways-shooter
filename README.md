@@ -4,8 +4,7 @@ A simple shooting game built with Python and Pygame. You control a ship on the l
 
 This is an exercise from the Alien Invasion project in *Python Crash Course* by Eric Matthes (Chapter 14). The main project is a vertical shooter — this exercise flips it sideways, adding a trash theme and sound effects.
 
-🎮 [Watch gameplay demo](videos/short_gameplay.mp4) | [Extended gameplay](videos/long_gameplay.mp4)
-
+🎮 [Watch gameplay demo](videos/short_gameplay.mp4)
 ## How to Play
 
 - Move the **ship** up and down with the arrow keys
